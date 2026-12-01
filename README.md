@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0056-merge-intervals](https://github.com/Shubhangi086/leetcode-solution/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Shubhangi086/leetcode-solution/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Shubhangi086/leetcode-solution/tree/master/0088-merge-sorted-array) |
+| [0136-single-number](https://github.com/Shubhangi086/leetcode-solution/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/Shubhangi086/leetcode-solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/Shubhangi086/leetcode-solution/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Shubhangi086/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Shubhangi086/leetcode-solution/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/Shubhangi086/leetcode-solution/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
