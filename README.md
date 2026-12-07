@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Shubhangi086/leetcode-solution/tree/master/0387-first-unique-character-in-a-string) |
+| [0933-number-of-recent-calls](https://github.com/Shubhangi086/leetcode-solution/tree/master/0933-number-of-recent-calls) |
 ## Counting
 |  |
 | ------- |
@@ -212,4 +213,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shubhangi086/leetcode-solution/tree/master/0169-majority-element) |
+## Design
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Shubhangi086/leetcode-solution/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Shubhangi086/leetcode-solution/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
