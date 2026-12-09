@@ -2,7 +2,7 @@ class MyStack:
 
     def __init__(self):
         self.q=deque()
-        self.q2=[]
+        
     def push(self, x: int) -> None:
         self.q.append(x)
         for i in range(len(self.q)-1):
@@ -15,7 +15,7 @@ class MyStack:
         return self.q[0]
 
     def empty(self) -> bool:
-        return not self.q and not self.q2
+        return not self.q 
 
 
 # Your MyStack object will be instantiated and called as such:
