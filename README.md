@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0049-group-anagrams](https://github.com/Shubhangi086/leetcode-solution/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Shubhangi086/leetcode-solution/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shubhangi086/leetcode-solution/tree/master/0387-first-unique-character-in-a-string) |
+| [0649-dota2-senate](https://github.com/Shubhangi086/leetcode-solution/tree/master/0649-dota2-senate) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/Shubhangi086/leetcode-solution/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shubhangi086/leetcode-solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Queue
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0225-implement-stack-using-queues](https://github.com/Shubhangi086/leetcode-solution/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Shubhangi086/leetcode-solution/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shubhangi086/leetcode-solution/tree/master/0387-first-unique-character-in-a-string) |
+| [0649-dota2-senate](https://github.com/Shubhangi086/leetcode-solution/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/Shubhangi086/leetcode-solution/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Shubhangi086/leetcode-solution/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Shubhangi086/leetcode-solution/tree/master/2073-time-needed-to-buy-tickets) |
@@ -234,4 +236,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/Shubhangi086/leetcode-solution/tree/master/0933-number-of-recent-calls) |
+## Greedy
+|  |
+| ------- |
+| [0649-dota2-senate](https://github.com/Shubhangi086/leetcode-solution/tree/master/0649-dota2-senate) |
 <!---LeetCode Topics End-->
