@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/Shubhangi086/leetcode-solution/tree/master/0279-perfect-squares) |
+| [0994-rotting-oranges](https://github.com/Shubhangi086/leetcode-solution/tree/master/0994-rotting-oranges) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0739-daily-temperatures](https://github.com/Shubhangi086/leetcode-solution/tree/master/0739-daily-temperatures) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/Shubhangi086/leetcode-solution/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [0904-fruit-into-baskets](https://github.com/Shubhangi086/leetcode-solution/tree/master/0904-fruit-into-baskets) |
+| [0994-rotting-oranges](https://github.com/Shubhangi086/leetcode-solution/tree/master/0994-rotting-oranges) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shubhangi086/leetcode-solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Shubhangi086/leetcode-solution/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Shubhangi086/leetcode-solution/tree/master/2073-time-needed-to-buy-tickets) |
@@ -240,4 +242,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0649-dota2-senate](https://github.com/Shubhangi086/leetcode-solution/tree/master/0649-dota2-senate) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/Shubhangi086/leetcode-solution/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
